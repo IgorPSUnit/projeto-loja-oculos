@@ -1,0 +1,32 @@
+.container {
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    background-image: url("../../../public/capa.png");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+.content {
+    display: flex;
+    flex-direction: row-reverse;
+    width: 50%;
+}
+
+.container_texto {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 500px;
+    gap: 20px;
+    color: #ffffff;
+}
+
+.container_texto h1 {
+    font-size: 50px;
+}
+
+.container_texto p {
+    font-size: 25px;
+}

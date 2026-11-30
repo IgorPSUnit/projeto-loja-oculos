@@ -1,0 +1,30 @@
+.container {
+    display: flex;
+    justify-content: center;
+    background-color: #fff;
+    width: 100%;
+    padding: 20px;
+}
+
+.container_topo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 1024px;
+}
+
+.logo_img {
+    width: auto;
+    height: 50px;
+}
+
+.container_links {
+    display: flex;
+    gap: 20px;
+}
+
+.link {
+    color: #000000;
+    text-decoration: none;
+}

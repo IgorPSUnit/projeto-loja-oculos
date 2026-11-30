@@ -1,0 +1,100 @@
+.container_sobre {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 100px 20px;
+    background-color: #f8f7ff;
+}
+
+.container_text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 10px;
+    width: 100%;
+    max-width: 1024px;
+    margin-bottom: 60px;
+}
+
+.container_text h3 {
+    font-size: 24px;
+}
+
+.container_text p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.container_mosaico {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 300px);
+    max-width: 1024px;
+    justify-items: center;
+    background-color: #fff;
+}
+
+.imagem {
+    max-height: 300px;
+    width: 100%;
+    object-fit:fill;
+    object-position: center;
+}
+
+.container_mosaico_celula_text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+    width: 100%;
+    max-height: 300px;
+    border: 1px solid #a4a4a4;
+}
+
+.container_mosaico_celula  {
+    max-height: 300px;
+    width: 100%;
+    border: 1px solid #a4a4a4;
+}
+
+.container_mosaico_celula_text h4 {
+    font-size: 28px;
+}
+
+.container_mosaico_celula_text p {
+    text-align: center;
+    font-size: 20px;
+    line-height: 1.5;
+    color: #4a4a4a;
+}
+
+@media (max-width: 768px) {
+
+    .container_sobre {
+        padding: 50px 20px;
+    }
+
+    .container_text {
+        margin-bottom: 30px;
+    }
+
+    .container_mosaico {
+        grid-template-columns: 1fr;
+        grid-auto-rows: auto;
+    }
+
+    .container_mosaico_celula {
+        height: 250px;
+    }
+
+    .container_mosaico_celula_text {
+        min-height: 180px;
+        padding: 20px;
+    }
+
+}
